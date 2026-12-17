@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "spearswap",
+  "version": "1.0.0",
+  "name": "Spear Swap",
+  "description": "Swaps to your mace after a spear jab hits a player.",
+  "environment": "client",
+  "entrypoints": { "client": ["spearswap.SpearSwap"] },
+  "mixins": ["spearswap.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}

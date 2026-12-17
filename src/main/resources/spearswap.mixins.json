@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "spearswap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["StabMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
